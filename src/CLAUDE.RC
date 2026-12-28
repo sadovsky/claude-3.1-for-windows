@@ -1,0 +1,21 @@
+ClaudeIcon ICON claude.ico
+
+ClaudeMenu MENU
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "&New Chat", 200
+        MENUITEM SEPARATOR
+        MENUITEM "E&xit", 201
+    END
+    POPUP "&Model"
+    BEGIN
+        MENUITEM "Claude &Haiku  (9600 baud)", 210, CHECKED
+        MENUITEM "Claude &Sonnet  (requires 386 Enhanced Mode)", 211, GRAYED
+        MENUITEM "Claude &Opus  (requires math coprocessor)", 212, GRAYED
+    END
+    POPUP "&Help"
+    BEGIN
+        MENUITEM "&About Claude...", 220
+    END
+END
