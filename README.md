@@ -17,8 +17,9 @@ back down the line a few characters at a time.
 
 - Time-of-day greeting, serif type, and a 16-colour take on the cream and orange look
   (the orange is a red and yellow checkerboard; the cream is dithered)
-- Model menu: Haiku (9600 baud), Sonnet (requires 386 Enhanced Mode),
-  Opus (requires math coprocessor)
+- A Model menu that is a joke: Haiku is ticked, and Sonnet ("requires 386 Enhanced Mode")
+  and Opus ("requires math coprocessor") are greyed out and do nothing. The bridge always
+  uses Haiku; the requirements are made up.
 - Status bar with period-appropriate thinking messages
 - File > New Chat
 - About 13 KB
@@ -62,6 +63,10 @@ Each message is a real request made with your own Claude account.
 - Bridge to client: plain ASCII text, ending with `0x04`.
 
 ## Disclaimer
+
+Don't really use this. Don't really use Windows 3.1 in 2026. This is a joke
+that happens to compile. There is no security of any kind: Windows 3.1 has had
+no fixes in decades, and the bridge will pass along whatever arrives on its port.
 
 This is an unofficial fan project. It is not affiliated with, endorsed by or
 supported by Anthropic or Microsoft.
