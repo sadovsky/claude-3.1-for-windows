@@ -3,7 +3,9 @@
 The Claude release that shipped in 1992. A native 16-bit chat client for
 Microsoft Windows 3.1, written in C against the Windows 3.1 API.
 
-![Claude 3.1 running on Windows 3.1](docs/screenshot.png)
+![Claude 3.1 being launched from Program Manager and answering two questions](docs/demo.gif)
+
+The same demo as a video: [docs/demo.mp4](docs/demo.mp4). A still: [docs/screenshot.png](docs/screenshot.png).
 
 Windows 3.1 has no idea what the internet is, so neither does this program.
 It opens COM1 at 9600 baud and talks to whatever is on the other end of the
